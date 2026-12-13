@@ -1,3 +1,5 @@
+![MK-StackFolio — project banner](assets/banner.svg)
+
 # Full-Stack Developer Portfolio — Kazi Musharraf (MK Knight)
 
 A full-stack portfolio spanning **React, Next.js, Node and cloud** — end-to-end product engineering, from UI to API to deploy, in a cinematic motion-driven showcase.
@@ -96,3 +98,8 @@ Inspired by the Awesome GitHub Profile README directory; [source-by-source revie
 ## Agent access
 
 The portfolio now links a public [agent guide](https://fullstack.mkazi.live/agents), canonical [JSON evidence](https://mkazi.live/api/portfolio), [OpenAPI](https://mkazi.live/openapi.json), and a [read-only MCP server](https://mkazi.live/mcp). Tools expose public profile/project evidence and prepare unsent discussion outlines. See the guide for connection instructions and limitations. AI search inclusion and ranking are not guaranteed.
+
+
+## Preview
+
+![MK-StackFolio live screenshot](assets/screenshots/MK-StackFolio.png)
