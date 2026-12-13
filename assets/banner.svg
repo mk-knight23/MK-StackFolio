@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="MK-StackFolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080c17"/><stop offset="55%" stop-color="#0d1424"/><stop offset="100%" stop-color="#111a2e"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f472b6"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/></linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="88"/></filter>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <g filter="url(#soft)" opacity="0.55"><circle cx="180" cy="90" r="190" fill="#f472b6"/><circle cx="1090" cy="60" r="180" fill="#8b5cf6"/><circle cx="760" cy="420" r="210" fill="#22d3ee"/></g>
+  <rect x="40" y="34" width="1200" height="352" rx="26" fill="url(#glass)" stroke="rgba(255,255,255,0.16)"/>
+  <rect x="40" y="34" width="1200" height="352" rx="26" fill="none" stroke="url(#accent)" stroke-opacity="0.28"/>
+  <rect x="40" y="34" width="1200" height="3" rx="1.5" fill="url(#accent)" opacity="0.9"/>
+  <text x="72" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" letter-spacing="3" fill="#8b5cf6">KAZI MUSHARRAF</text>
+  <text x="1208" y="104" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" fill="rgba(255,255,255,0.55)">HTML  ·  ★ 3</text>
+  <text x="72" y="180" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="-1">MK-StackFolio</text>
+  <text x="72" y="232" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="20" fill="rgba(255,255,255,0.72)">Full-stack developer portfolio of Musharraf Kazi — React, Next.js, Node, end-to-end prod…</text>
+  <rect x="72" y="318" width="81" height="30" rx="15" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/><text x="112" y="338" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" fill="rgba(255,255,255,0.82)" text-anchor="middle">portfolio</text><rect x="163" y="318" width="51" height="30" rx="15" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/><text x="188" y="338" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" fill="rgba(255,255,255,0.82)" text-anchor="middle">react</text><rect x="224" y="318" width="88" height="30" rx="15" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/><text x="268" y="338" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" fill="rgba(255,255,255,0.82)" text-anchor="middle">typescript</text><rect x="322" y="318" width="36" height="30" rx="15" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/><text x="340" y="338" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" fill="rgba(255,255,255,0.82)" text-anchor="middle">api</text><rect x="368" y="318" width="155" height="30" rx="15" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/><text x="445" y="338" font-family="ui-sans-serif,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" fill="rgba(255,255,255,0.82)" text-anchor="middle">fullstack-developer</text>
+  <text x="1208" y="338" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="rgba(255,255,255,0.5)">github.com/mk-knight23</text>
+</svg>
